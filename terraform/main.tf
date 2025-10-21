@@ -13,7 +13,7 @@ data "aws_subnets" "default" {
 
 # Security group for ECS
 resource "aws_security_group" "ecs_sg" {
-  name        = "ecs-sg"
+  name        = "ecs-sg1"
   description = "Allow HTTP inbound"
   vpc_id      = data.aws_vpc.default.id
 
